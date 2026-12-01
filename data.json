@@ -225,5 +225,20 @@
     "note": "Provádím opravy počítačů, notebooků - i u Vás doma. Případně i tabletů a mobilů. Pro více informací mě můžete kontaktovat.",
     "ico": "07903430",
     "icoName": "Matěj Rampáček"
+  },
+  {
+    "id": "p-mx4vd9cg1ovcuie",
+    "name": "Adam Dědek",
+    "city": "Nymburk",
+    "lat": 50.1853,
+    "lon": 15.0415,
+    "phone": "734855349",
+    "email": "dedek.adam901@icloud.com",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet"
+    ],
+    "visits": true
   }
 ]
