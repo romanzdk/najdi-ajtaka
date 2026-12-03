@@ -463,5 +463,22 @@
       "ostatni"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mx7vx0ch3s2yly",
+    "name": "Martin Kučera",
+    "city": "Domažlice",
+    "lat": 49.4404,
+    "lon": 12.9297,
+    "email": "servis@pckucera.cz",
+    "web": "https://pckucera.cz/",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true
   }
 ]
