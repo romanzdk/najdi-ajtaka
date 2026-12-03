@@ -274,5 +274,20 @@
     "visits": true,
     "ico": "28578627",
     "icoName": "PROFINETWORKS s.r.o."
+  },
+  {
+    "id": "p-mx7l1xj4mmhd7b",
+    "name": "PC Služby Jansa - Servis a údržba počítačů v Jihlavě",
+    "city": "Jihlava",
+    "lat": 49.3961,
+    "lon": 15.5903,
+    "phone": "+420721401721",
+    "email": "pc.sluzby.jansa@gmail.com",
+    "web": "https://zdrave-pc.cz/",
+    "services": [
+      "pocitac"
+    ],
+    "visits": true,
+    "note": "Hledáte spolehlivý PC servis v Jihlavě a okolí? Rychlá a odborná pomoc pro vaše zařízení! Výběr správného odborníka pro údržbu a opravy vašeho počítače je klíčový pro zajištění dlouhé životnosti a optimálního výkonu vašeho zařízení."
   }
 ]
