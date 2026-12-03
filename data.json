@@ -255,5 +255,24 @@
     ],
     "visits": true,
     "note": "Provádíme profesionální servis IT u zákazníka, stavby PC sestav na míru, opravy nefunkčních notebooků, záchranu a zálohu dat, modernizace a opravy PC všech značek, kompletní instalace OS Windows, expresní opravy či správu sítě. Poskytujeme poradenství v IT a mnoho dalšího."
+  },
+  {
+    "id": "p-mx7kuvc71h79l4r",
+    "name": "PROFINETWORKS s.r.o.",
+    "city": "okres Šumperk",
+    "lat": 49.9751,
+    "lon": 16.9504,
+    "phone": "777782342",
+    "email": "info@profinetworks.cz",
+    "web": "https://profinetworks.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna"
+    ],
+    "visits": true,
+    "ico": "28578627",
+    "icoName": "PROFINETWORKS s.r.o."
   }
 ]
