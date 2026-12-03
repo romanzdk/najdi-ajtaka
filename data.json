@@ -404,5 +404,26 @@
       "ostatni"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mx7psawq1jsptkk",
+    "name": "Prolamy s.r.o.",
+    "city": "Teplice",
+    "lat": 50.6407,
+    "lon": 13.8244,
+    "phone": "724826377",
+    "email": "michal.kriz@prolamy.cz",
+    "web": "https://www.prolamy.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Dobrý den, společnost Prolamy je zde pro své zákazníky od roku 2013. Zabýváme se servisem a prodejem výpočetní techniky a všeho kolem ní. Máte k dispozici novou i repasovanou výpočetní techniku s plnou 24 měsíční zárukou.\nVelmi si zakládáme na profesionalitě a jasné komunikaci se zákazníkem",
+    "ico": "05882877",
+    "icoName": "Prolamy s.r.o."
   }
 ]
