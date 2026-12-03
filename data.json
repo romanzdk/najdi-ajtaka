@@ -480,5 +480,24 @@
       "ostatni"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mx7wnht118hiwov",
+    "name": "OPRAVY PC TŘEBÍČ - Petr Muška",
+    "city": "Střítež 92",
+    "lat": 49.1895,
+    "lon": 15.8979,
+    "phone": "608731256",
+    "email": "petr.muska@seznam.cz",
+    "web": "https://opravypctrebic.cz",
+    "services": [
+      "pocitac",
+      "internet",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Postarám se o diagnostiku závady, opravu počítače, servis notebooku i řešení problémů se systémem Windows.\nNabízím individuální přístup, dlouholeté zkušenosti a srozumitelné řešení vašich technických problémů.\nPomáhám zákazníkům v Třebíči a okolí.",
+    "ico": "65790600",
+    "icoName": "Petr Muška"
   }
 ]
