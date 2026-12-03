@@ -366,5 +366,26 @@
     ],
     "visits": true,
     "note": "Poskytujeme veškeré IT služby - Mělník a okolí"
+  },
+  {
+    "id": "p-mx7n89kk105un6t",
+    "name": "IT Doma",
+    "city": "Praha a okolí",
+    "lat": 50.0908,
+    "lon": 14.4686,
+    "phone": "228222752",
+    "email": "info@it-doma.cz",
+    "web": "https://it-doma.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Pomáháme firmám a domácnostem se kompletně postarat o jejich IT. Rádi přijedeme přímo ke klientům domů nebo do firmy.",
+    "ico": "22343652",
+    "icoName": "IT Doma s.r.o."
   }
 ]
