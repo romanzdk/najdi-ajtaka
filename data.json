@@ -387,5 +387,22 @@
     "note": "Pomáháme firmám a domácnostem se kompletně postarat o jejich IT. Rádi přijedeme přímo ke klientům domů nebo do firmy.",
     "ico": "22343652",
     "icoName": "IT Doma s.r.o."
+  },
+  {
+    "id": "p-mx7nldav1v4iqbq",
+    "name": "Habro",
+    "city": "Prostějov",
+    "lat": 49.4721,
+    "lon": 17.1118,
+    "phone": "775363325",
+    "web": "https://www.habro.cz/",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true
   }
 ]
