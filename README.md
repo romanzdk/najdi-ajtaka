@@ -10,8 +10,7 @@ Web: https://najdiajtaka.cz/
 - Mapa: Leaflet + OpenStreetMap. Hledání města: Nominatim.
 - Přihláška: formulář `pridat-se.html` → Cloudflare Worker (`worker/index.js`, adresa `https://muj-ajtak.romanzdk.workers.dev/prihlaska`).
   - Worker zkontroluje údaje (`prihlaska.js`), ochranu proti robotům (Turnstile), najde město na mapě a ověří IČO v ARES.
-  - Pak založí **soukromé** issue v `romanzdk/najdi-ajtaka-prihlasky`.
-  - O každé nové přihlášce pošle e-mail na romanzdk@gmail.com (Cloudflare Email Routing, odesílatel prihlasky@najdiajtaka.cz).
+  - Pak založí **soukromé** issue v `romanzdk/najdi-ajtaka-prihlasky`; o novém issue přijde e-mail z GitHub Actions.
 - Schválení je automatické: hned po založení issue ho workflow v soukromém repu zkontroluje (pravidla jsou tam, ne tady) a buď ajťáka zapíše do `data.json` (`scripts/schvalit.mjs`; oprava od téhož člověka přepíše jeho kartu), nebo dá štítek `podezrele`. Ruční schválení: štítek `schvaleno`.
 
 ## Ruční přidání nebo odebrání
