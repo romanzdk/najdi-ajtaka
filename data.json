@@ -240,5 +240,20 @@
       "internet"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mx7jeipp1rfy3a6",
+    "name": "PC servis Třebíč",
+    "city": "Třebíč",
+    "lat": 49.2159,
+    "lon": 15.8811,
+    "phone": "734749610",
+    "email": "info@pcservistrebic.cz",
+    "web": "https://pcservistrebic.cz",
+    "services": [
+      "pocitac"
+    ],
+    "visits": true,
+    "note": "Provádíme profesionální servis IT u zákazníka, stavby PC sestav na míru, opravy nefunkčních notebooků, záchranu a zálohu dat, modernizace a opravy PC všech značek, kompletní instalace OS Windows, expresní opravy či správu sítě. Poskytujeme poradenství v IT a mnoho dalšího."
   }
 ]
