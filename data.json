@@ -289,5 +289,26 @@
     ],
     "visits": true,
     "note": "Hledáte spolehlivý PC servis v Jihlavě a okolí? Rychlá a odborná pomoc pro vaše zařízení! Výběr správného odborníka pro údržbu a opravy vašeho počítače je klíčový pro zajištění dlouhé životnosti a optimálního výkonu vašeho zařízení."
+  },
+  {
+    "id": "p-mx7l4lfu1ulyn8i",
+    "name": "Tomáš Bíško • IJK Pardubice",
+    "city": "Pardubice – Polabiny",
+    "lat": 50.0498,
+    "lon": 15.7627,
+    "phone": "737542202",
+    "email": "tomas.bisko@ijkpardubice.cz",
+    "web": "https://www.ijkpardubice.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Jsem ajťák z Pardubic a zakládám si na osobním přístupu, férových cenách a kvalitně odvedené práci. Výpočetní technice se věnuji od roku 1996. Rád pomáhám i seniorům, vše trpělivě a srozumitelně vysvětlím. Pomohu vám doma i na dálku. Mám více než 250 recenzí na Googlu s hodnocením 5★.",
+    "ico": "87363747",
+    "icoName": "Tomáš Bíško"
   }
 ]
