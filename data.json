@@ -445,5 +445,23 @@
     "visits": true,
     "ico": "24276944",
     "icoName": "eABM s.r.o."
+  },
+  {
+    "id": "p-mx7vvmyc15ac0pa",
+    "name": "DYNA s.r.o",
+    "city": "Domažlice",
+    "lat": 49.4404,
+    "lon": 12.9297,
+    "phone": "702993888",
+    "email": "servis@dy-na.cz",
+    "web": "https://dy-na.cz/",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true
   }
 ]
