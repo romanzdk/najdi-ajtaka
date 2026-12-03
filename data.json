@@ -347,5 +347,24 @@
     ],
     "visits": true,
     "note": "Řešíme veškeré věci v IT. Děláme opravy PC, notebooků, tabletů, mobilů, tiskáren, pomůžeme s nastavením všech zařízení i na dálku. Po dobu opravy po dohodě zapůjčíme náhradní zařízení.  Prodáváme repasované i nové zařízení jako jsou notebooky, PC, tablety, tiskárny a další. Rádi každému pomůžeme a p"
+  },
+  {
+    "id": "p-mx7mv4wq1pkcz73",
+    "name": "Počítačová Pohotovost Mělník",
+    "city": "Mělník",
+    "lat": 50.3521,
+    "lon": 14.4748,
+    "phone": "773800680",
+    "email": "vedouci@pocitace-pohotovost.cz",
+    "web": "http://www.pocitace-pohotovost.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Poskytujeme veškeré IT služby - Mělník a okolí"
   }
 ]
