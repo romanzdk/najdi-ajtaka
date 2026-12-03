@@ -310,5 +310,23 @@
     "note": "Jsem ajťák z Pardubic a zakládám si na osobním přístupu, férových cenách a kvalitně odvedené práci. Výpočetní technice se věnuji od roku 1996. Rád pomáhám i seniorům, vše trpělivě a srozumitelně vysvětlím. Pomohu vám doma i na dálku. Mám více než 250 recenzí na Googlu s hodnocením 5★.",
     "ico": "87363747",
     "icoName": "Tomáš Bíško"
+  },
+  {
+    "id": "p-mx7lr23329qeob",
+    "name": "QuantumIT",
+    "city": "Nový Bor",
+    "lat": 50.7579,
+    "lon": 14.5555,
+    "phone": "739342065",
+    "email": "info@quantumit.cz",
+    "web": "https://quantumit.cz/",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true
   }
 ]
