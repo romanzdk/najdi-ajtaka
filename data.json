@@ -328,5 +328,24 @@
       "ostatni"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mx7m8et456a3qr",
+    "name": "Servisnotebook",
+    "city": "Rychnov nad Kněžnou",
+    "lat": 50.1633,
+    "lon": 16.2748,
+    "phone": "+420608463186",
+    "email": "jzatecka@gmail.com",
+    "web": "https://servisnotebook.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Řešíme veškeré věci v IT. Děláme opravy PC, notebooků, tabletů, mobilů, tiskáren, pomůžeme s nastavením všech zařízení i na dálku. Po dobu opravy po dohodě zapůjčíme náhradní zařízení.  Prodáváme repasované i nové zařízení jako jsou notebooky, PC, tablety, tiskárny a další. Rádi každému pomůžeme a p"
   }
 ]
