@@ -648,5 +648,25 @@
     "note": "Franta už neví, jak dál? Moudrý servis! (I bez Franty!) 😁 Počítače, tiskárny, Wi-Fi, sítě a zálohy pro domácnosti i firmy. Profesionální servis v Ústí a okolí: 2 000 Kč/h. Doprava do 25 km v ceně; do 10 km účtujeme už od 30 minut (1 000 Kč). Garantovaný servis od 348 Kč/měs. Vše vč. DPH.",
     "ico": "01207211",
     "icoName": "Martin Moudrý"
+  },
+  {
+    "id": "p-mx9dqvnb10h9d52",
+    "name": "Jan Klement - ITCServis",
+    "city": "Ostrava",
+    "lat": 49.8354,
+    "lon": 18.293,
+    "phone": "+420601369300",
+    "email": "zakazky@itcservis.cz",
+    "web": "https://www.itcservis.cz",
+    "services": [
+      "pocitac",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Servis tiskáren všech značek, počítačů, notebooku, záchrana dat, velkoplošný tisk, záchrana dat.",
+    "ico": "74122452",
+    "icoName": "Jan Klement"
   }
 ]
