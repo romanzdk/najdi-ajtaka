@@ -499,5 +499,24 @@
     "note": "Postarám se o diagnostiku závady, opravu počítače, servis notebooku i řešení problémů se systémem Windows.\nNabízím individuální přístup, dlouholeté zkušenosti a srozumitelné řešení vašich technických problémů.\nPomáhám zákazníkům v Třebíči a okolí.",
     "ico": "65790600",
     "icoName": "Petr Muška"
+  },
+  {
+    "id": "p-mx8oqgd82671s",
+    "name": "Ing. Aleš Přibyl",
+    "city": "Rychnov nad Kněžnou +50km",
+    "lat": 50.1633,
+    "lon": 16.2748,
+    "phone": "737666296",
+    "email": "pribyl@profiajtaci.cz",
+    "web": "https://www.profiajtaci.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Kompletní servis počítačové techniky, správa sítí, obnova dat, složení pc na míru, tvorba www stránek vše s 20 letou praxí"
   }
 ]
