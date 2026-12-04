@@ -518,5 +518,23 @@
     ],
     "visits": true,
     "note": "Kompletní servis počítačové techniky, správa sítí, obnova dat, složení pc na míru, tvorba www stránek vše s 20 letou praxí"
+  },
+  {
+    "id": "p-mx8qv9e0umo5pi",
+    "name": "Digitální Soused",
+    "city": "Ostrava",
+    "lat": 49.8354,
+    "lon": 18.293,
+    "phone": "792536191",
+    "email": "info@digitalnisoused.cz",
+    "web": "https://digitalnisoused.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true
   }
 ]
