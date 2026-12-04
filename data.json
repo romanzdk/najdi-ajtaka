@@ -575,5 +575,22 @@
     "visits": true,
     "ico": "27312241",
     "icoName": "ALCOMP.CZ s.r.o."
+  },
+  {
+    "id": "p-mx8zd8e412umy1k",
+    "name": "Václav Pithart",
+    "city": "Nový Bor",
+    "lat": 50.7579,
+    "lon": 14.5555,
+    "phone": "603231881",
+    "email": "vaclav@pithart.eu",
+    "services": [
+      "pocitac",
+      "internet",
+      "tiskarna"
+    ],
+    "visits": true,
+    "ico": "22563962",
+    "icoName": "Václav Pithart"
   }
 ]
