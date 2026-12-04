@@ -628,5 +628,25 @@
       "tiskarna"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mx984hvclgl4o1",
+    "name": "Martin Moudrý - Moudrý servis",
+    "city": "Ústí nad Labem, Střekov",
+    "lat": 50.6516,
+    "lon": 14.0647,
+    "phone": "778088788",
+    "email": "info@moudry-servis.cz",
+    "web": "https://moudry-servis.cz/",
+    "services": [
+      "pocitac",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Franta už neví, jak dál? Moudrý servis! (I bez Franty!) 😁 Počítače, tiskárny, Wi-Fi, sítě a zálohy pro domácnosti i firmy. Profesionální servis v Ústí a okolí: 2 000 Kč/h. Doprava do 25 km v ceně; do 10 km účtujeme už od 30 minut (1 000 Kč). Garantovaný servis od 348 Kč/měs. Vše vč. DPH.",
+    "ico": "01207211",
+    "icoName": "Martin Moudrý"
   }
 ]
