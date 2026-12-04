@@ -555,5 +555,25 @@
     ],
     "visits": true,
     "note": "Působíme hlavně Liberecko + Frýdlantský výběžek, po dohodě i Jablonec a okolí"
+  },
+  {
+    "id": "p-mx8zchlk1v9rtlt",
+    "name": "ALCOMP.CZ s.r.o.",
+    "city": "Česká Lípa",
+    "lat": 50.6865,
+    "lon": 14.5373,
+    "phone": "733684404",
+    "email": "servis@alcomp.cz",
+    "web": "https://www.alcomp.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "ico": "27312241",
+    "icoName": "ALCOMP.CZ s.r.o."
   }
 ]
