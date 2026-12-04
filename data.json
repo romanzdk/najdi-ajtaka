@@ -536,5 +536,24 @@
       "ostatni"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mx8vpg7ddygd5a",
+    "name": "Počítače Liberec",
+    "city": "Raspenava",
+    "lat": 50.9042,
+    "lon": 15.1146,
+    "phone": "728925256",
+    "email": "michal.sutnar@gmail.com",
+    "web": "https://pocitaceliberec.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Působíme hlavně Liberecko + Frýdlantský výběžek, po dohodě i Jablonec a okolí"
   }
 ]
