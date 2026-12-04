@@ -592,5 +592,24 @@
     "visits": true,
     "ico": "22563962",
     "icoName": "Václav Pithart"
+  },
+  {
+    "id": "p-mx90stu0cpy5ac",
+    "name": "Ing. David Viktorin",
+    "city": "Otinoves",
+    "lat": 49.4212,
+    "lon": 16.8717,
+    "phone": "775941568",
+    "email": "info@dv-data.cz",
+    "services": [
+      "pocitac",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Spravujeme IT, instalujeme kamerové systémy, budujeme počítačové sítě a zajišťujeme moderní zabezpečení. Vše pod jednou střechou – spolehlivě, profesionálně a s důrazem na vaše potřeby.",
+    "ico": "02609720",
+    "icoName": "Ing. David Viktorin"
   }
 ]
