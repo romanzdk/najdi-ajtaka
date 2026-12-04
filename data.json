@@ -611,5 +611,22 @@
     "note": "Spravujeme IT, instalujeme kamerové systémy, budujeme počítačové sítě a zajišťujeme moderní zabezpečení. Vše pod jednou střechou – spolehlivě, profesionálně a s důrazem na vaše potřeby.",
     "ico": "02609720",
     "icoName": "Ing. David Viktorin"
+  },
+  {
+    "id": "p-mx94q6biqbkq5w",
+    "name": "dílna 404",
+    "city": "Plzeň",
+    "lat": 49.7477,
+    "lon": 13.3775,
+    "phone": "723309201",
+    "email": "dilna404@seznam.cz",
+    "web": "https://dilna404.cz/",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna"
+    ],
+    "visits": true
   }
 ]
