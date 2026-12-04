@@ -668,5 +668,26 @@
     "note": "Servis tiskáren všech značek, počítačů, notebooku, záchrana dat, velkoplošný tisk, záchrana dat.",
     "ico": "74122452",
     "icoName": "Jan Klement"
+  },
+  {
+    "id": "p-mx9fdla31o0knkl",
+    "name": "Martin Kouřil",
+    "city": "Ostrava",
+    "lat": 49.8354,
+    "lon": 18.293,
+    "phone": "779970089",
+    "email": "servis@kouril.eu",
+    "web": "https://kouril.eu/",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Kompletní servis výpočetní techniky.",
+    "ico": "04263952",
+    "icoName": "Martin Kouřil"
   }
 ]
