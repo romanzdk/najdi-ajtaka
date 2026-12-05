@@ -714,12 +714,12 @@
   {
     "id": "p-mxac05wh10r68o",
     "name": "Stronger Computers s.r.o.",
-    "city": "Most",
-    "lat": 50.5033,
-    "lon": 13.6361,
+    "city": "Rudolická 1706,Most",
+    "lat": 50.5105,
+    "lon": 13.6513,
     "phone": "+420608365202",
     "email": "stronger.computers@hotmail.com",
-    "web": "https://www.stronger.cz",
+    "web": "https://www.stronger.cz/",
     "services": [
       "pocitac",
       "telefon",
@@ -727,7 +727,7 @@
       "tiskarna",
       "ostatni"
     ],
-    "visits": false,
+    "visits": true,
     "note": "Instalujem jakýkoli běžný software ,hardware a příslušenství, převod dat z telefonu do telefonu, instalace tiskáren na pc/notebook, internet atd...",
     "ico": "28729609",
     "icoName": "Stronger Computers s.r.o."
