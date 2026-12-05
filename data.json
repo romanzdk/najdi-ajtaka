@@ -689,5 +689,26 @@
     "note": "Kompletní servis výpočetní techniky.",
     "ico": "04263952",
     "icoName": "Martin Kouřil"
+  },
+  {
+    "id": "p-mxa8plxp16pgxc2",
+    "name": "Comphe, s. r. o.",
+    "city": "Vyškov",
+    "lat": 49.2778,
+    "lon": 16.9994,
+    "phone": "728594544",
+    "email": "Hejkerlik@comphe.cz",
+    "web": "https://www.Comphe.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Servis PC a notebooků. Správa sítě a HW. Možnost výjezdu.",
+    "ico": "29906083",
+    "icoName": "Comphe s.r.o."
   }
 ]
