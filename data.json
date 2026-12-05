@@ -710,5 +710,26 @@
     "note": "Servis PC a notebooků. Správa sítě a HW. Možnost výjezdu.",
     "ico": "29906083",
     "icoName": "Comphe s.r.o."
+  },
+  {
+    "id": "p-mxac05wh10r68o",
+    "name": "Stronger Computers s.r.o.",
+    "city": "Most",
+    "lat": 50.5033,
+    "lon": 13.6361,
+    "phone": "+420608365202",
+    "email": "stronger.computers@hotmail.com",
+    "web": "https://www.stronger.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": false,
+    "note": "Instalujem jakýkoli běžný software ,hardware a příslušenství, převod dat z telefonu do telefonu, instalace tiskáren na pc/notebook, internet atd...",
+    "ico": "28729609",
+    "icoName": "Stronger Computers s.r.o."
   }
 ]
