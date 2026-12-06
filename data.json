@@ -731,5 +731,25 @@
     "note": "Instalujem jakýkoli běžný software ,hardware a příslušenství, převod dat z telefonu do telefonu, instalace tiskáren na pc/notebook, internet atd...",
     "ico": "28729609",
     "icoName": "Stronger Computers s.r.o."
+  },
+  {
+    "id": "p-mxcbs93p1jysvoe",
+    "name": "SQC s.r.o.",
+    "city": "Zlín",
+    "lat": 49.2268,
+    "lon": 17.6667,
+    "phone": "+420608455961",
+    "email": "podpora@sqczlin.cz",
+    "web": "http://sqx.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna"
+    ],
+    "visits": true,
+    "note": "Raději řeším technické problémy vzdáleně, pokud je to možné. Umím technické věci vysvětlit lidskou řečí a mám většinou trpělivost i s méně zkušenými uživateli. Z výjezdů do bytů a domů se snažím vymluvit, ale v létě, když se dá vyrazit na skútru, je to trochu lepší. 🙂",
+    "ico": "25556525",
+    "icoName": "SQC s.r.o."
   }
 ]
