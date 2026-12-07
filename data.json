@@ -751,5 +751,26 @@
     "note": "Raději řeším technické problémy vzdáleně, pokud je to možné. Umím technické věci vysvětlit lidskou řečí a mám většinou trpělivost i s méně zkušenými uživateli. Z výjezdů do bytů a domů se snažím vymluvit, ale v létě, když se dá vyrazit na skútru, je to trochu lepší. 🙂",
     "ico": "25556525",
     "icoName": "SQC s.r.o."
+  },
+  {
+    "id": "p-mxd0dp3p1ojl9p8",
+    "name": "Martin Koller",
+    "city": "Olomouc",
+    "lat": 49.5941,
+    "lon": 17.2511,
+    "phone": "732131202",
+    "email": "info@tech-fix.cz",
+    "web": "https://www.tech-fix.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Služba výjezdového servisního technika až k Vám domů v Olomouci a okolí do 30 km. Rád pomohu s problémy, které trápí váš počítač nebo notebook, zapojením a nastavením nové tiskárny, WiFi routeru, chytré televize a další chytré elektroniky.",
+    "ico": "19348941",
+    "icoName": "Martin Koller"
   }
 ]
