@@ -1,0 +1,11 @@
+version: 2
+updates:
+  # package.json currently has no dependencies; this covers the ones added later.
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    groups:
+      npm:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
