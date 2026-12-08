@@ -34,7 +34,20 @@ npx wrangler secret put TURNSTILE_SECRET  # z Cloudflare → Turnstile
 
 ## Vývoj
 
+Projekt nemá žádné závislosti ani build krok, `npm install` není potřeba.
+
 ```sh
 npm test                 # node --test tests/
 python3 -m http.server   # pak http://localhost:8000
 ```
+
+## Nasazení
+
+- Web: stačí commit do `main` — GitHub Pages staví z `main` (kořen repa, CNAME `najdiajtaka.cz`).
+- Worker: `npx wrangler deploy` (viz výše).
+
+## Licence
+
+Kód je proprietární, všechna práva vyhrazena. Třetí strany: písmo Plus Jakarta Sans
+(SIL OFL 1.1, `fonts/OFL.txt`), Leaflet (BSD 2-Clause, `vendor/leaflet/LICENSE`),
+mapová data © OpenStreetMap přispěvatelé.
