@@ -6,9 +6,9 @@ Web: https://najdiajtaka.cz/
 
 ## Jak to funguje
 
-- Statická stránka na GitHub Pages. Seznam ajťáků je v `data.json`.
+- Statická stránka na GitHub Pages. Seznam ajťáků je v [`data.json`](data.json).
 - Mapa: Leaflet + OpenStreetMap. Hledání města: Nominatim.
-- Přihláška: formulář `pridat-se.html` → Cloudflare Worker (`worker/index.js`, adresa `https://muj-ajtak.romanzdk.workers.dev/prihlaska`).
+- Přihláška: formulář [`pridat-se.html`](pridat-se.html) → Cloudflare Worker ([`worker/index.js`](worker/index.js), adresa `https://muj-ajtak.romanzdk.workers.dev/prihlaska`).
   - Worker zkontroluje údaje (`prihlaska.js`), ochranu proti robotům (Turnstile), najde město na mapě a ověří IČO v ARES.
   - Pak založí **soukromé** issue v `romanzdk/najdi-ajtaka-prihlasky`; o novém issue přijde e-mail z GitHub Actions.
 - Schválení je automatické: hned po založení issue ho workflow v soukromém repu zkontroluje (pravidla jsou tam, ne tady) a buď ajťáka zapíše do `data.json` (`scripts/schvalit.mjs`; oprava od téhož člověka přepíše jeho kartu), nebo dá štítek `podezrele`. Ruční schválení: štítek `schvaleno`.
@@ -22,7 +22,7 @@ Uprav `data.json` (souřadnice města najdeš třeba na mapy.com, zaokrouhli na 
   "phone": "777123456", "services": ["pocitac", "telefon"], "visits": true }
 ```
 
-Typy pomoci: `pocitac`, `telefon`, `internet`, `tiskarna`, `ostatni`. Nepovinné: `email`, `web`, `note`, `ico` + `icoName`.
+Vyplň aspoň jeden kontakt (`phone` nebo `email`) a aspoň jeden typ pomoci v `services`: `pocitac`, `telefon`, `internet`, `tiskarna` nebo `ostatni`. Nepovinná pole jsou `web`, `note` a dvojice `ico` + `icoName`. Pole `visits` určuje, jestli ajťák přijíždí domů.
 
 ## Worker
 
@@ -37,7 +37,7 @@ npx wrangler secret put TURNSTILE_SECRET  # z Cloudflare → Turnstile
 Projekt nemá žádné závislosti ani build krok, `npm install` není potřeba.
 
 ```sh
-npm test                 # node --test tests/
+npm test                 # node --test
 python3 -m http.server   # pak http://localhost:8000
 ```
 
