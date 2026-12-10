@@ -772,5 +772,23 @@
     "note": "Služba výjezdového servisního technika až k Vám domů v Olomouci a okolí do 30 km. Rád pomohu s problémy, které trápí váš počítač nebo notebook, zapojením a nastavením nové tiskárny, WiFi routeru, chytré televize a další chytré elektroniky.",
     "ico": "19348941",
     "icoName": "Martin Koller"
+  },
+  {
+    "id": "p-mxhett551azp4xv",
+    "name": "ROOT4U s.r.o.",
+    "city": "Lomnice nad Popelkou",
+    "lat": 50.5311,
+    "lon": 15.3729,
+    "phone": "727970563",
+    "email": "info@root4u.cz",
+    "web": "https://root4u.cz",
+    "services": [
+      "pocitac",
+      "internet",
+      "ostatni"
+    ],
+    "visits": true,
+    "ico": "07669470",
+    "icoName": "ROOT4U s.r.o."
   }
 ]
