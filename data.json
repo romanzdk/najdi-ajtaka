@@ -808,5 +808,22 @@
       "ostatni"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mxhjxsm7x25btd",
+    "name": "Intraservis",
+    "city": "Přišimasy",
+    "lat": 50.0506,
+    "lon": 14.7625,
+    "phone": "735076388",
+    "email": "intraservis@gmail.com",
+    "web": "https://intraservis.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna"
+    ],
+    "visits": true
   }
 ]
