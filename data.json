@@ -825,5 +825,21 @@
       "tiskarna"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mxhplzm0moy67f",
+    "name": "LEAL.CZ, s. r. o.",
+    "city": "Litoměřice",
+    "lat": 50.5341,
+    "lon": 14.1318,
+    "phone": "608955992",
+    "email": "litomerice@lealcomputer.cz",
+    "services": [
+      "pocitac",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": false
   }
 ]
