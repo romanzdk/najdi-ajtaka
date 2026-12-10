@@ -790,5 +790,23 @@
     "visits": true,
     "ico": "07669470",
     "icoName": "ROOT4U s.r.o."
+  },
+  {
+    "id": "p-mxhi7i3z7flpx2",
+    "name": "H&S COMPUTER s.r.o.",
+    "city": "PRACHATICE",
+    "lat": 49.0129,
+    "lon": 13.9978,
+    "phone": "602272613",
+    "email": "info@hs.cz",
+    "web": "http://www.hs.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true
   }
 ]
