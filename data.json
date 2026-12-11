@@ -841,5 +841,26 @@
       "ostatni"
     ],
     "visits": false
+  },
+  {
+    "id": "p-mxitkj2k1wivmrh",
+    "name": "David Kucej - DKTech",
+    "city": "Petřvald",
+    "lat": 49.8311,
+    "lon": 18.3898,
+    "phone": "739552932",
+    "email": "kucislp@gmail.com",
+    "web": "https://dktechservis.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Profesionální servis a opravy počítačů, notebooků, mobilů, herních konzolí a jiné elektroniky. \nNávrhy, realizace a servis datových sítí a kamerových systémů.\nIT poradenství",
+    "ico": "21810290",
+    "icoName": "David Kucej"
   }
 ]
