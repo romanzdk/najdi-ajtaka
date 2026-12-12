@@ -17,7 +17,7 @@ const json = (data, status, origin) => new Response(status === 204 ? null : JSON
 
 const withoutId = (body) => body.replace(/"id": "[^"]*"/, '');
 
-// People often press submit twice or resend after a reload; an identical application from the last hour is not created again.
+// People often press submit twice or resend after a reload; check the latest 30 issues from the last hour (fails open if GitHub is unavailable) so an identical application is not created twice.
 async function alreadySent(result, headers) {
   try {
     const res = await fetch(`https://api.github.com/repos/${REPO}/issues?state=all&per_page=30`, { headers });
