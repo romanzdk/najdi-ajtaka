@@ -862,5 +862,24 @@
     "note": "Profesionální servis a opravy počítačů, notebooků, mobilů, herních konzolí a jiné elektroniky. \nNávrhy, realizace a servis datových sítí a kamerových systémů.\nIT poradenství",
     "ico": "21810290",
     "icoName": "David Kucej"
+  },
+  {
+    "id": "p-mxkqk4te1tk3vsb",
+    "name": "Hodinový IT",
+    "city": "České Budějovice",
+    "lat": 48.9747,
+    "lon": 14.4743,
+    "phone": "606098384",
+    "email": "info@hodinovyajty.cz",
+    "web": "https://hodinovyajty.cz/",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Hodinový IT je služba výpomoci při problémech s výpočetní technikou, periferiemi apod. pro domácnosti."
   }
 ]
