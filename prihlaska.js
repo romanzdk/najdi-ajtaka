@@ -108,14 +108,14 @@ export function buildIssueBody(p, geo, ico, helper) {
     ? `${inlineCode(p.ico)} → ARES: ${inlineCode(ico.name)}, ale jméno nesedí → bez štítku`
     : `${inlineCode(p.ico)} → bez štítku (${ico.reason})`;
   return [
-    '**Zkontroluj před schválením:**',
+    '**Údaje přihlášky:**',
     `- Jméno: ${inlineCode(p.name)}`,
     `- Místo na mapě: ${inlineCode(geo.label)} (${geo.lat}, ${geo.lon})`,
     `- IČO: ${icoLine}`,
-    '- Zavolej na uvedené číslo a ověř, že to je opravdu on/ona.',
     '',
-    'Schválení: přidej štítek **schvaleno**. Údaje se dají před schválením opravit přímo v JSON níže (Edit).',
-    'Zamítnutí: issue smaž (Delete issue).',
+    'Běžnou přihlášku automaticky zkontroluje a zveřejní workflow. Podezřelou označí štítkem **podezrele** ke ruční kontrole.',
+    'Ruční schválení: přidej štítek **schvaleno**. Údaje se dají před schválením opravit přímo v JSON níže (Edit).',
+    'Zamítnutí: issue zavři (nebo smaž, pokud má zmizet z úložiště).',
     '',
     `${fence}json`,
     json,
