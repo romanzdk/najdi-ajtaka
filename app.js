@@ -158,7 +158,7 @@ function popupContent(h) {
   return div;
 }
 
-// Helpers from the same town share coordinates; fan their pins out in pixels so none hides another at any zoom.
+// Helpers sharing identical coordinates (lat/lon) would stack; fan their pins out in pixels so none hides another at any zoom.
 function pinIcon(h, i = 0, n = 1) {
   const div = el('div', 'pin');
   div.append(el('b', null, initials(h.name)));

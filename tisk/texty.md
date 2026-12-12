@@ -102,7 +102,7 @@ Dobrý den,
 spustil jsem web Najdi ajťáka (najdiajtaka.cz), kde senioři a jejich rodiny hledají pomoc s počítačem a mobilem v okolí. Rád bych vás tam zdarma uvedl, bez provize. Lidé vám volají přímo.
 
 Přidání trvá 3 minuty: najdiajtaka.cz/pridat-se.html
-Když vyplníte IČO, zobrazí se u vás „IČO v registru ARES“.
+Když vyplníte platné IČO a název v registru ARES sedí k vašemu jménu, zobrazí se u vás „IČO v registru ARES“.
 
 Díky,
 Roman Žydyk

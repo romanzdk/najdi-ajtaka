@@ -1,6 +1,6 @@
 # Můj ajťák — návrh (v1)
 
-> Aktualizace 2026-11-23: přihlášky už nejdou přes GitHub issue, ale přes formulář → Cloudflare Worker → soukromé repo. Web se jmenuje Najdi ajťáka (najdiajtaka.cz). Aktuální stav je v README.md.
+> Historický návrh (v1, 2026-11-23). Aktualizace 2026-12-12: přihlášky nejdou přes veřejné GitHub issue, ale přes formulář → Cloudflare Worker → neveřejné GitHub issue v `romanzdk/najdi-ajtaka-prihlasky`, odkud je workflow automaticky kontroluje a zveřejňuje. Web se jmenuje Najdi ajťáka (najdiajtaka.cz). Aktuální stav je v README.md.
 
 ## Proč
 Lidé (hlavně senioři), kteří potřebují pomoc s IT a nevědí, kde ji hledat, najdou ajťáka ve svém okolí a zavolají mu.

@@ -1,6 +1,6 @@
 # Můj ajťák — Implementation Plan
 
-> Aktualizace 2026-11-23: přihlášky už nejdou přes GitHub issue, ale přes formulář → Cloudflare Worker → soukromé repo. Web se jmenuje Najdi ajťáka (najdiajtaka.cz). Aktuální stav je v README.md.
+> Historický plán (v1, 2026-11-23). Aktualizace 2026-12-12: přihlášky nejdou přes veřejné GitHub issue, ale přes formulář → Cloudflare Worker → neveřejné GitHub issue v `romanzdk/najdi-ajtaka-prihlasky`, odkud je workflow automaticky kontroluje a zveřejňuje. Web se jmenuje Najdi ajťáka (najdiajtaka.cz). Aktuální stav je v README.md.
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
