@@ -14,7 +14,7 @@ A kdybys znal někoho dalšího, kdo by to dělal, budu rád, když mu to přepo
 
 Ahoj sousedi 👋 Spouštím web najdiajtaka.cz: seznam lidí z okolí, kteří pomůžou hlavně seniorům s počítačem, mobilem nebo Wi-Fi. Senior nebo jeho děti najdou na mapě nejbližšího ajťáka a zavolají mu.
 
-Hledám první ajťáky z Mnichovic, Říčan a okolí. Nemusíte být profík, stačí základy a trpělivost. Přidání trvá 3 minuty, je zdarma a bez provize, cenu si určujete sami. Hodí se i pro studenty.
+Hledám první ajťáky z Mnichovic, Říčan a okolí. Nemusíte být profík, stačí základy a trpělivost. Přidání trvá 3 minuty, je zdarma a bez provize, cenu si určujete sami. Hodí se i pro studenty od 18 let.
 
 👉 najdiajtaka.cz/pridat-se.html
 
@@ -28,7 +28,7 @@ Hodně lidí v okolí, hlavně seniorů, potřebuje občas pomoct s technikou: n
 
 Proto vzniká web **Najdi ajťáka** (najdiajtaka.cz). Je to jednoduchý seznam lidí z okolí, kteří s technikou pomůžou. Senior nebo jeho rodina na mapě najde nejbližšího ajťáka a zavolá mu.
 
-Teď hledáme první ajťáky z Mnichovic, Říčan a okolí. Nemusíte být profesionál, stačí, když rozumíte základům a máte trpělivost. Hodí se to i pro studenty.
+Teď hledáme první ajťáky z Mnichovic, Říčan a okolí. Nemusíte být profesionál, stačí, když rozumíte základům a máte trpělivost. Hodí se to i pro studenty od 18 let.
 
 - přidání trvá 3 minuty, je zdarma a bez provize,
 - lidé vám volají přímo, cenu si domluvíte sami (nebo pomáháte zdarma),
@@ -85,7 +85,7 @@ Dobrý den,
 
 spustil jsem neziskový web Najdi ajťáka (najdiajtaka.cz). Senioři z okolí na něm najdou člověka, který jim pomůže s mobilem, počítačem nebo Wi-Fi.
 
-Pro studenty, kteří s technikou umí, to může být dobrá příležitost: pomoct sousedům, získat praxi, případně si i přivydělat. Přidání je zdarma, trvá 3 minuty a cenu si určují sami.
+Pro plnoleté studenty (18+), kteří s technikou umí, to může být dobrá příležitost: pomoct sousedům, získat praxi, případně si i přivydělat. Přidání je zdarma, trvá 3 minuty a cenu si určují sami.
 
 Mohl byste prosím přeposlat tuto informaci studentům, nebo vyvěsit přiložený leták? Formulář je na najdiajtaka.cz/pridat-se.html.
 
