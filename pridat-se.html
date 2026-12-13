@@ -17,6 +17,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Jak upravím svůj záznam?", "acceptedAnswer": {"@type": "Answer", "text": "Vyplňte znovu formulář výše se stejným jménem a aspoň jedním původním kontaktem (telefonem nebo e-mailem) — po schválení se vaše karta přepíše novými údaji. Pokud chcete změnit jméno nebo oba kontakty najednou, napište nám e-mail a záznam upravíme ručně."}}, {"@type": "Question", "name": "Jak se můžu ze seznamu smazat?", "acceptedAnswer": {"@type": "Answer", "text": "Napište nám e-mail se svým jménem a kontaktem z karty (ideálně z adresy uvedené v záznamu). Záznam z webu odstraníme do 30 dnů. Podrobnosti najdete na stránce Ochrana osobních údajů."}}, {"@type": "Question", "name": "Kolik stojí být v seznamu a jak si domlouvám cenu?", "acceptedAnswer": {"@type": "Answer", "text": "Zveřejnění na webu je zdarma a nebereme žádnou provizi. Cenu za pomoc (nebo jestli pomáháte zdarma) si domlouváte přímo s lidmi, kteří se vám ozvou."}}, {"@type": "Question", "name": "Musím mít IČO?", "acceptedAnswer": {"@type": "Answer", "text": "Ne, IČO je nepovinné — přidat se můžete i bez něj. Pokud máte živnost nebo firmu, IČO vyplníte a název v registru ARES sedí k vašemu jménu, zobrazíme u vaší karty štítek „IČO v registru ARES“."}}, {"@type": "Question", "name": "Jak probíhá schválení a co se na webu zveřejní?", "acceptedAnswer": {"@type": "Answer", "text": "Přihlášku automaticky zkontrolujeme a po schválení ji zveřejníme na webu; podezřelé nebo nejasné přihlášky procházíme ručně. Zveřejňujeme jen údaje z formuláře (jméno, město a jeho přibližnou polohu na mapě, kontakt, služby, poznámku a případné IČO). Přesnou adresu neuvádíme."}}]}</script>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
@@ -27,6 +28,7 @@
     <p><a href="./">← Zpět na hledání</a></p>
     <h1>Přidat se jako ajťák</h1>
     <p>Umíte poradit s počítačem nebo mobilem? Vyplňte formulář. Přihlášku automaticky zkontrolujeme a po schválení vás přidáme na web. Přidání je zdarma a bez provize.</p>
+    <p class="hint">Už jste v seznamu a chcete svůj záznam upravit nebo smazat? <a href="#faq-ajtaci">Časté otázky pro ajťáky</a>.</p>
 
     <div id="already" class="already" hidden>
       <strong>Z tohoto zařízení jste přihlášku už poslali (<time></time>).</strong>
@@ -100,6 +102,32 @@
     </div>
 
     <p class="hint">Nechcete vyplňovat formulář? <button type="button" class="js-mail linkish" data-subject="Chci se přidat do seznamu Najdi ajťáka">Napište nám e-mail</button>.</p>
+
+    <section class="faq-section" id="faq-ajtaci" aria-labelledby="faq-ajtaci-heading">
+      <h2 id="faq-ajtaci-heading">Časté otázky pro ajťáky</h2>
+      <div class="faq">
+        <details>
+          <summary>Jak upravím svůj záznam?</summary>
+          <p>Vyplňte znovu formulář výše se stejným jménem a aspoň jedním původním kontaktem (telefonem nebo e-mailem) — po schválení se vaše karta přepíše novými údaji. Pokud chcete změnit jméno nebo oba kontakty najednou, <button type="button" class="linkish js-mail" data-subject="Úprava záznamu v Najdi ajťáka">napište nám e-mail</button> a záznam upravíme ručně.</p>
+        </details>
+        <details>
+          <summary>Jak se můžu ze seznamu smazat?</summary>
+          <p><button type="button" class="linkish js-mail" data-subject="Odebrání ze seznamu Najdi ajťáka">Napište nám e-mail</button> se svým jménem a kontaktem z karty (ideálně z adresy uvedené v záznamu). Záznam z webu odstraníme do 30 dnů. Podrobnosti najdete na stránce <a href="ochrana-udaju.html">Ochrana osobních údajů</a>.</p>
+        </details>
+        <details>
+          <summary>Kolik stojí být v seznamu a jak si domlouvám cenu?</summary>
+          <p>Zveřejnění na webu je zdarma a nebereme žádnou provizi. Cenu za pomoc (nebo jestli pomáháte zdarma) si domlouváte přímo s lidmi, kteří se vám ozvou.</p>
+        </details>
+        <details>
+          <summary>Musím mít IČO?</summary>
+          <p>Ne, IČO je nepovinné — přidat se můžete i bez něj. Pokud máte živnost nebo firmu, IČO vyplníte a název v registru ARES sedí k vašemu jménu, zobrazíme u vaší karty štítek „IČO v registru ARES“.</p>
+        </details>
+        <details>
+          <summary>Jak probíhá schválení a co se na webu zveřejní?</summary>
+          <p>Přihlášku automaticky zkontrolujeme a po schválení ji zveřejníme na webu; podezřelé nebo nejasné přihlášky procházíme ručně. Zveřejňujeme jen údaje z formuláře (jméno, město a jeho přibližnou polohu na mapě, kontakt, služby, poznámku a případné IČO). Přesnou adresu neuvádíme.</p>
+        </details>
+      </div>
+    </section>
   </main>
   <script type="module" src="pridat-se.js"></script>
   <script data-goatcounter="https://najdiajtaka.goatcounter.com/count" async src="https://gc.zgo.at/count.v4.js" integrity="sha384-nRw6qfbWyJha9LhsOtSb2YJDyZdKvvCFh0fJYlkquSFjUxp9FVNugbfy8q1jdxI+" crossorigin="anonymous"></script>

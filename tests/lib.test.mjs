@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { distanceKm, sortByDistance, filterByServices, formatDistance, geocodeQueryUrl, SERVICES } from '../lib.js';
+import { readFileSync } from 'node:fs';
+import { distanceKm, sortByDistance, filterByServices, formatDistance, geocodeQueryUrl, SERVICES, INITIAL_LIMIT, PAGE_STEP, moreButtonLabel } from '../lib.js';
 
 const praha = { lat: 50.0755, lon: 14.4378 };
 const brno = { lat: 49.1951, lon: 16.6068 };
@@ -58,4 +59,38 @@ test('initials takes first letters of first two words, skipping dashes', async (
   assert.equal(initials('Ukázka – Petra Svobodová'), 'UP');
   assert.equal(initials('šimon'), 'Š');
   assert.equal(initials('<b>'), '?');
+});
+
+test('moreButtonLabel handles Czech plurals and steps', () => {
+  assert.equal(INITIAL_LIMIT, 5);
+  assert.equal(PAGE_STEP, 10);
+  assert.equal(moreButtonLabel(0), '');
+  assert.equal(moreButtonLabel(-3), '');
+  assert.equal(moreButtonLabel(42), 'Zobrazit dalších 10');
+  assert.equal(moreButtonLabel(11), 'Zobrazit dalších 10');
+  assert.equal(moreButtonLabel(10), 'Zobrazit zbývajících 10');
+  assert.equal(moreButtonLabel(5), 'Zobrazit zbývajících 5');
+  assert.equal(moreButtonLabel(4), 'Zobrazit zbývající 4');
+  assert.equal(moreButtonLabel(2), 'Zobrazit zbývající 2');
+  assert.equal(moreButtonLabel(1), 'Zobrazit posledního ajťáka');
+  assert.equal(moreButtonLabel(5, 1), 'Zobrazit dalšího ajťáka');
+  assert.equal(moreButtonLabel(5, 3), 'Zobrazit další 3');
+});
+
+test('FAQPage JSON-LD matches visible FAQ details on index.html and pridat-se.html', () => {
+  const strip = (s) => s.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+  for (const file of ['index.html', 'pridat-se.html']) {
+    const html = readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
+    const ldScripts = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .map((m) => JSON.parse(m[1]));
+    const faqLd = ldScripts.find((o) => o['@type'] === 'FAQPage');
+    assert.ok(faqLd, `${file} should contain FAQPage JSON-LD`);
+    const details = [...html.matchAll(/<details>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g)]
+      .map((m) => ({ q: strip(m[1]), a: strip(m[2]) }));
+    assert.equal(faqLd.mainEntity.length, details.length, `${file} FAQ count mismatch`);
+    for (let i = 0; i < details.length; i++) {
+      assert.equal(faqLd.mainEntity[i].name, details[i].q, `${file} question ${i} mismatch`);
+      assert.equal(faqLd.mainEntity[i].acceptedAnswer.text, details[i].a, `${file} answer ${i} mismatch`);
+    }
+  }
 });
