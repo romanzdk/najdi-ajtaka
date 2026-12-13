@@ -881,5 +881,22 @@
     ],
     "visits": true,
     "note": "Hodinový IT je služba výpomoci při problémech s výpočetní technikou, periferiemi apod. pro domácnosti."
+  },
+  {
+    "id": "p-mxly5zcjpt7khb",
+    "name": "Josef Sladký",
+    "city": "Rokycany",
+    "lat": 49.7429,
+    "lon": 13.5948,
+    "phone": "777064065",
+    "email": "sladkyjosef@email.cz",
+    "services": [
+      "pocitac",
+      "telefon",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true
   }
 ]
