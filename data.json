@@ -898,5 +898,20 @@
       "ostatni"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mxm9n6hz17g492r",
+    "name": "Servis notebooků a počítačů | pccb.cz",
+    "city": "České Budějovice",
+    "lat": 48.9747,
+    "lon": 14.4743,
+    "phone": "728320818",
+    "email": "servis@pccb.cz",
+    "web": "https://pccb.cz",
+    "services": [
+      "pocitac",
+      "tiskarna"
+    ],
+    "visits": true
   }
 ]
