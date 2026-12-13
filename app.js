@@ -1,9 +1,14 @@
-import { SERVICES, sortByDistance, filterByServices, formatDistance, formatPhone, geocodeQueryUrl, initials } from './lib.js';
+import { SERVICES, INITIAL_LIMIT, PAGE_STEP, sortByDistance, filterByServices, formatDistance, formatPhone, geocodeQueryUrl, initials, moreButtonLabel } from './lib.js';
 import { openMail } from './mail.js';
 
 const $ = (sel) => document.querySelector(sel);
 const statusEl = $('#status');
 const resultsEl = $('#results');
+const listControlsEl = $('#list-controls');
+const listProgressEl = $('#list-progress');
+const btnMoreEl = $('#btn-more');
+const btnAllEl = $('#btn-all');
+const btnLessEl = $('#btn-less');
 
 const map = L.map('map', { dragging: !L.Browser.mobile, tap: false }).setView([49.8, 15.5], 7);
 L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -14,6 +19,7 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
 let all = [];
 let origin = null;
 let userMarker = null;
+let visibleLimit = INITIAL_LIMIT;
 const markers = new Map();
 
 function el(tag, className, text) {
@@ -133,16 +139,35 @@ function emptyStart() {
   return li;
 }
 
+function updateListControls(total, shown) {
+  if (total <= INITIAL_LIMIT) {
+    listControlsEl.hidden = true;
+    return;
+  }
+  const remaining = total - shown;
+  listControlsEl.hidden = false;
+  listProgressEl.textContent = remaining > 0
+    ? `Zobrazeno ${shown} z celkem ${total}`
+    : `Zobrazeno všech ${total}`;
+  btnMoreEl.hidden = remaining <= 0;
+  if (remaining > 0) btnMoreEl.textContent = moreButtonLabel(remaining, PAGE_STEP);
+  btnAllEl.hidden = remaining <= PAGE_STEP;
+  if (remaining > PAGE_STEP) btnAllEl.textContent = `Zobrazit všechny (${total})`;
+  btnLessEl.hidden = shown <= INITIAL_LIMIT;
+}
+
 function render() {
   const list = currentList();
-  resultsEl.replaceChildren(...list.map(renderItem));
+  const visible = list.slice(0, visibleLimit);
+  resultsEl.replaceChildren(...visible.map(renderItem));
   $('#count').textContent = all.length ? String(list.length) : '';
   if (!list.length && all.length) resultsEl.append(el('li', 'empty', 'Pro vybranou pomoc zatím nikoho nemáme. Zkuste zrušit výběr nahoře. Služba je nová a ajťáci přibývají.'));
   if (!all.length) resultsEl.append(emptyStart());
+  updateListControls(list.length, visible.length);
   for (const [id, m] of markers) {
-    const visible = list.some((h) => h.id === id);
-    if (visible && !map.hasLayer(m)) m.addTo(map);
-    if (!visible && map.hasLayer(m)) m.remove();
+    const shownOnMap = list.some((h) => h.id === id);
+    if (shownOnMap && !map.hasLayer(m)) m.addTo(map);
+    if (!shownOnMap && map.hasLayer(m)) m.remove();
   }
 }
 
@@ -174,6 +199,7 @@ function setOrigin(lat, lon, label) {
     .addTo(map)
     .bindPopup(el('span', null, label));
   map.setView([lat, lon], 11);
+  visibleLimit = INITIAL_LIMIT;
   render();
   const nearest = currentList()[0];
   statusEl.textContent = nearest
@@ -226,7 +252,25 @@ $('#place-form').addEventListener('submit', async (e) => {
   }
 });
 
-$('#services').addEventListener('change', render);
+function expandList(nextLimit) {
+  const prevShown = resultsEl.querySelectorAll('.card').length;
+  visibleLimit = nextLimit;
+  render();
+  resultsEl.children[prevShown]?.focus({ preventScroll: true });
+}
+
+btnMoreEl.addEventListener('click', () => expandList(visibleLimit + PAGE_STEP));
+btnAllEl.addEventListener('click', () => expandList(currentList().length));
+btnLessEl.addEventListener('click', () => {
+  visibleLimit = INITIAL_LIMIT;
+  render();
+  $('.list-area').scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
+
+$('#services').addEventListener('change', () => {
+  visibleLimit = INITIAL_LIMIT;
+  render();
+});
 
 try {
   all = await (await fetch('data.json')).json();
@@ -239,6 +283,11 @@ for (const h of all) {
   const group = samePlace[`${h.lat},${h.lon}`];
   const m = L.marker([h.lat, h.lon], { icon: pinIcon(h, group.indexOf(h), group.length), title: h.name }).bindPopup(() => popupContent(h));
   m.on('click', () => {
+    const idx = currentList().findIndex((item) => item.id === h.id);
+    if (idx >= visibleLimit) {
+      visibleLimit = idx + 1;
+      render();
+    }
     focusHelper(h.id);
     resultsEl.querySelector(`[data-id="${CSS.escape(h.id)}"]`)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });

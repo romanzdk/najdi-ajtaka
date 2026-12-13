@@ -170,6 +170,10 @@ h2 { font-size: 1.5rem; letter-spacing: -0.01em; margin: 16px 0; display: flex; 
 .btn-outline:hover { border-color: var(--accent); }
 .report { font-size: 0.9rem; color: var(--muted); }
 .empty { padding: 24px; text-align: center; color: var(--muted); background: var(--surface); border-radius: var(--radius); border: 2px dashed var(--line); }
+.list-controls { margin-top: 16px; display: grid; gap: 8px; justify-items: center; text-align: center; }
+.list-progress { margin: 0; color: var(--muted); font-size: 0.95rem; font-weight: 600; }
+.list-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 20px; width: 100%; }
+.list-actions .btn-outline { flex: 1 1 240px; max-width: 100%; }
 
 #map { height: 280px; border-radius: var(--radius); box-shadow: var(--shadow); z-index: 0; }
 .pin {
@@ -187,9 +191,12 @@ h2 { font-size: 1.5rem; letter-spacing: -0.01em; margin: 16px 0; display: flex; 
 .steps { padding-left: 1.4em; margin: 0; display: grid; gap: 10px; }
 .helps { padding-left: 1.2em; margin: 0; display: grid; gap: 10px; }
 .faq { display: grid; gap: 10px; }
+.faq-group { font-size: 1.15rem; margin: 20px 0 10px; color: var(--muted); }
+.faq-section { margin-top: 36px; }
 .faq details { background: var(--surface); border-radius: 16px; box-shadow: var(--shadow); padding: 4px 20px; }
 .faq summary { cursor: pointer; font-weight: 700; padding: 12px 0; min-height: 48px; }
 .faq details p { margin: 0 0 14px; color: var(--muted); }
+.faq details .linkish { padding: 0; min-height: 0; display: inline; text-align: left; }
 @media (min-width: 960px) { .info-grid { grid-template-columns: 1fr 1fr; } }
 
 /* Footer */

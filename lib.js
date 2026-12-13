@@ -45,3 +45,18 @@ export function initials(name) {
   const words = name.split(/\s+/).filter((w) => /^\p{L}/u.test(w));
   return words.slice(0, 2).map((w) => w[0].toUpperCase()).join('') || '?';
 }
+
+export const INITIAL_LIMIT = 5;
+export const PAGE_STEP = 10;
+
+export function moreButtonLabel(remaining, step = PAGE_STEP) {
+  if (remaining <= 0) return '';
+  if (remaining > step) {
+    if (step === 1) return 'Zobrazit dalšího ajťáka';
+    if (step <= 4) return `Zobrazit další ${step}`;
+    return `Zobrazit dalších ${step}`;
+  }
+  if (remaining === 1) return 'Zobrazit posledního ajťáka';
+  if (remaining <= 4) return `Zobrazit zbývající ${remaining}`;
+  return `Zobrazit zbývajících ${remaining}`;
+}
