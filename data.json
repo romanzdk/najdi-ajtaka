@@ -913,5 +913,25 @@
       "tiskarna"
     ],
     "visits": true
+  },
+  {
+    "id": "p-mxprm0td16iyy5o",
+    "name": "Adam Hradský",
+    "city": "Nové Strašecí",
+    "lat": 50.1533,
+    "lon": 13.8998,
+    "phone": "603505857",
+    "email": "info@pc-sluzby.net",
+    "web": "https://www.pc-sluzby.net",
+    "services": [
+      "pocitac",
+      "internet",
+      "tiskarna",
+      "ostatni"
+    ],
+    "visits": true,
+    "note": "Poskytujeme počítačový servis pro Prahu, Kladno, Rakovník, Nové Strašecí a okolí. Pracujeme rychle a spolehlivě. Můžete se na nás obrátit.",
+    "ico": "01070762",
+    "icoName": "Adam Hradský"
   }
 ]
