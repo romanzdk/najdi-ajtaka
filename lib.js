@@ -60,3 +60,8 @@ export function moreButtonLabel(remaining, step = PAGE_STEP) {
   if (remaining <= 4) return `Zobrazit zbývající ${remaining}`;
   return `Zobrazit zbývajících ${remaining}`;
 }
+
+// Only a fixed path: the number and the helper's name must never reach analytics.
+export function countCallClick(gc = globalThis.goatcounter) {
+  if (typeof gc?.count === 'function') gc.count({ path: 'klik-telefon', title: 'Kliknutí na Zavolat', event: true });
+}
