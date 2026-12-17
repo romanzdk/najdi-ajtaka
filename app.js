@@ -1,4 +1,4 @@
-import { SERVICES, INITIAL_LIMIT, PAGE_STEP, sortByDistance, filterByServices, formatDistance, formatPhone, geocodeQueryUrl, initials, moreButtonLabel } from './lib.js';
+import { SERVICES, INITIAL_LIMIT, PAGE_STEP, sortByDistance, filterByServices, formatDistance, formatPhone, geocodeQueryUrl, initials, moreButtonLabel, countCallClick } from './lib.js';
 import { openMail } from './mail.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -104,7 +104,11 @@ function renderItem(h) {
   if (h.note) li.append(el('p', 'note', h.note));
 
   const actions = el('div', 'actions');
-  if (h.phone) actions.append(linkButton('btn-call', `tel:${h.phone}`, 'phone', `Zavolat ${formatPhone(h.phone)}`));
+  if (h.phone) {
+    const call = linkButton('btn-call', `tel:${h.phone}`, 'phone', `Zavolat ${formatPhone(h.phone)}`);
+    call.addEventListener('click', () => countCallClick());
+    actions.append(call);
+  }
   if (h.email) actions.append(linkButton('btn-outline', `mailto:${h.email}`, 'mail', h.email));
   if (h.web && /^https?:\/\//i.test(h.web)) {
     const a = linkButton('btn-outline', h.web, 'web', h.web.replace(/^https?:\/\//i, '').replace(/\/$/, ''));
@@ -178,6 +182,7 @@ function popupContent(h) {
     div.append(el('br'));
     const a = el('a', null, formatPhone(h.phone));
     a.href = `tel:${h.phone}`;
+    a.addEventListener('click', () => countCallClick());
     div.append(a);
   }
   return div;

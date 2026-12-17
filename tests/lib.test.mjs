@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { distanceKm, sortByDistance, filterByServices, formatDistance, geocodeQueryUrl, SERVICES, INITIAL_LIMIT, PAGE_STEP, moreButtonLabel } from '../lib.js';
+import { distanceKm, sortByDistance, filterByServices, formatDistance, geocodeQueryUrl, SERVICES, INITIAL_LIMIT, PAGE_STEP, moreButtonLabel, countCallClick } from '../lib.js';
 
 const praha = { lat: 50.0755, lon: 14.4378 };
 const brno = { lat: 49.1951, lon: 16.6068 };
@@ -93,4 +93,15 @@ test('FAQPage JSON-LD matches visible FAQ details on index.html and pridat-se.ht
       assert.equal(faqLd.mainEntity[i].acceptedAnswer.text, details[i].a, `${file} answer ${i} mismatch`);
     }
   }
+});
+
+test('countCallClick sends one anonymous event without phone or name', () => {
+  const calls = [];
+  countCallClick({ count: (vars) => calls.push(vars) });
+  assert.deepEqual(calls, [{ path: 'klik-telefon', title: 'Kliknutí na Zavolat', event: true }]);
+});
+
+test('countCallClick does nothing when GoatCounter is not loaded', () => {
+  assert.doesNotThrow(() => countCallClick(undefined));
+  assert.doesNotThrow(() => countCallClick({}));
 });
