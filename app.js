@@ -173,7 +173,7 @@ function render() {
   if (!list.length && all.length) resultsEl.append(el('li', 'empty', 'Pro vybranou pomoc zatím nikoho nemáme. Zkuste zrušit výběr nahoře. Služba je nová a ajťáci přibývají.'));
   if (!all.length) resultsEl.append(emptyStart());
   updateListControls(list.length, visible.length);
-  $('#far').hidden = !isFar(list[0]);
+  $('#far').hidden = !(origin && isFar(sortByDistance(all, origin)[0]));
   for (const [id, m] of markers) {
     const shownOnMap = list.some((h) => h.id === id);
     if (shownOnMap && !map.hasLayer(m)) m.addTo(map);
@@ -227,6 +227,7 @@ $('#btn-locate').addEventListener('click', () => {
     statusEl.textContent = 'Polohu se nepodařilo zjistit. Napište prosím své město nebo PSČ do pole níže.';
     $('#place-input').focus();
   };
+  $('#far').hidden = true;
   if (!navigator.geolocation) return fail();
   statusEl.textContent = 'Zjišťuji vaši polohu…';
   // Firefox calls neither callback when the prompt is dismissed with "Not now".
@@ -245,6 +246,7 @@ $('#place-form').addEventListener('submit', async (e) => {
     statusEl.textContent = 'Napište prosím město nebo PSČ.';
     return;
   }
+  $('#far').hidden = true;
   const btn = e.submitter || $('#place-form button');
   btn.disabled = true;
   statusEl.textContent = 'Hledám…';
