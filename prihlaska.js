@@ -9,6 +9,15 @@ export function normalizePhone(s) {
   return s.replace(/[^\d+]/g, '').replace(/^00/, '+');
 }
 
+// One contact can be written several ways; both the check and the publishing must see them as the same.
+export const phoneKey = (s) => String(s || '').replace(/\D/g, '').replace(/^420(?=\d{9}$)/, '');
+export const emailKey = (s) => String(s || '').toLowerCase();
+
+export function sharesContact(a, b) {
+  const same = (key, x, y) => key(x) !== '' && key(x) === key(y);
+  return same(phoneKey, a.phone, b.phone) || same(emailKey, a.email, b.email);
+}
+
 export function fromForm(raw) {
   const phone = oneLine(raw.phone, 40);
   return {
@@ -61,7 +70,7 @@ export async function checkIco(ico, fetchFn = fetch) {
 }
 
 const LEGAL_FORMS = /\b(s\.?\s?r\.?\s?o|spol|a\.?\s?s|v\.?\s?o\.?\s?s|k\.?\s?s|z\.?\s?s|o\.?\s?p\.?\s?s|se)\b\.?/g;
-const simplify = (s) => (s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+export const simplify = (s) => (s || '').normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
   .replace(LEGAL_FORMS, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
 
 export function namesMatch(applicant, aresName) {

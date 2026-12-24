@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { distanceKm, sortByDistance, filterByServices, formatDistance, geocodeQueryUrl, SERVICES, INITIAL_LIMIT, PAGE_STEP, moreButtonLabel, countCallClick } from '../lib.js';
+import { distanceKm, sortByDistance, filterByServices, formatDistance, geocodeQueryUrl, SERVICES, INITIAL_LIMIT, PAGE_STEP, moreButtonLabel, countContactClick, isFar } from '../lib.js';
 
 const praha = { lat: 50.0755, lon: 14.4378 };
 const brno = { lat: 49.1951, lon: 16.6068 };
@@ -85,7 +85,7 @@ test('FAQPage JSON-LD matches visible FAQ details on index.html and pridat-se.ht
       .map((m) => JSON.parse(m[1]));
     const faqLd = ldScripts.find((o) => o['@type'] === 'FAQPage');
     assert.ok(faqLd, `${file} should contain FAQPage JSON-LD`);
-    const details = [...html.matchAll(/<details>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g)]
+    const details = [...html.matchAll(/<details>\s*<summary[^>]*>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>\s*<\/details>/g)]
       .map((m) => ({ q: strip(m[1]), a: strip(m[2]) }));
     assert.equal(faqLd.mainEntity.length, details.length, `${file} FAQ count mismatch`);
     for (let i = 0; i < details.length; i++) {
@@ -95,13 +95,25 @@ test('FAQPage JSON-LD matches visible FAQ details on index.html and pridat-se.ht
   }
 });
 
-test('countCallClick sends one anonymous event without phone or name', () => {
+test('countContactClick sends one anonymous event per contact type', () => {
   const calls = [];
-  countCallClick({ count: (vars) => calls.push(vars) });
-  assert.deepEqual(calls, [{ path: 'klik-telefon', title: 'Kliknutí na Zavolat', event: true }]);
+  const gc = { count: (vars) => calls.push(vars) };
+  for (const kind of ['phone', 'email', 'web']) countContactClick(kind, gc);
+  assert.deepEqual(calls, [
+    { path: 'klik-telefon', title: 'Kliknutí na Zavolat', event: true },
+    { path: 'klik-email', title: 'Kliknutí na e-mail', event: true },
+    { path: 'klik-web', title: 'Kliknutí na web', event: true },
+  ]);
 });
 
-test('countCallClick does nothing when GoatCounter is not loaded', () => {
-  assert.doesNotThrow(() => countCallClick(undefined));
-  assert.doesNotThrow(() => countCallClick({}));
+test('countContactClick does nothing when GoatCounter is not loaded', () => {
+  assert.doesNotThrow(() => countContactClick('phone', undefined));
+  assert.doesNotThrow(() => countContactClick('phone', {}));
+});
+
+test('isFar is true only for a known nearest helper over 30 km away', () => {
+  assert.equal(isFar({ distanceKm: 30.1 }), true);
+  assert.equal(isFar({ distanceKm: 30 }), false);
+  assert.equal(isFar({}), false);
+  assert.equal(isFar(undefined), false);
 });
