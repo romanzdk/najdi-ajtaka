@@ -61,7 +61,19 @@ export function moreButtonLabel(remaining, step = PAGE_STEP) {
   return `Zobrazit zbývajících ${remaining}`;
 }
 
-// Only a fixed path: the number and the helper's name must never reach analytics.
-export function countCallClick(gc = globalThis.goatcounter) {
-  if (typeof gc?.count === 'function') gc.count({ path: 'klik-telefon', title: 'Kliknutí na Zavolat', event: true });
+const FAR_KM = 30;
+
+export function isFar(nearest) {
+  return nearest?.distanceKm > FAR_KM;
+}
+
+// Only fixed paths: the contact and the helper's name must never reach analytics.
+const CLICK_EVENTS = {
+  phone: { path: 'klik-telefon', title: 'Kliknutí na Zavolat' },
+  email: { path: 'klik-email', title: 'Kliknutí na e-mail' },
+  web: { path: 'klik-web', title: 'Kliknutí na web' },
+};
+
+export function countContactClick(kind, gc = globalThis.goatcounter) {
+  if (typeof gc?.count === 'function') gc.count({ ...CLICK_EVENTS[kind], event: true });
 }

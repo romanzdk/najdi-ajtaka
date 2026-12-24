@@ -1,4 +1,4 @@
-import { SERVICES, INITIAL_LIMIT, PAGE_STEP, sortByDistance, filterByServices, formatDistance, formatPhone, geocodeQueryUrl, initials, moreButtonLabel, countCallClick } from './lib.js';
+import { SERVICES, INITIAL_LIMIT, PAGE_STEP, sortByDistance, filterByServices, formatDistance, formatPhone, geocodeQueryUrl, initials, moreButtonLabel, countContactClick, isFar } from './lib.js';
 import { openMail } from './mail.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -106,14 +106,19 @@ function renderItem(h) {
   const actions = el('div', 'actions');
   if (h.phone) {
     const call = linkButton('btn-call', `tel:${h.phone}`, 'phone', `Zavolat ${formatPhone(h.phone)}`);
-    call.addEventListener('click', () => countCallClick());
+    call.addEventListener('click', () => countContactClick('phone'));
     actions.append(call);
   }
-  if (h.email) actions.append(linkButton('btn-outline', `mailto:${h.email}`, 'mail', h.email));
+  if (h.email) {
+    const mail = linkButton('btn-outline', `mailto:${h.email}`, 'mail', h.email);
+    mail.addEventListener('click', () => countContactClick('email'));
+    actions.append(mail);
+  }
   if (h.web && /^https?:\/\//i.test(h.web)) {
     const a = linkButton('btn-outline', h.web, 'web', h.web.replace(/^https?:\/\//i, '').replace(/\/$/, ''));
     a.rel = 'noopener nofollow';
     a.target = '_blank';
+    a.addEventListener('click', () => countContactClick('web'));
     actions.append(a);
   }
   li.append(actions);
@@ -168,6 +173,7 @@ function render() {
   if (!list.length && all.length) resultsEl.append(el('li', 'empty', 'Pro vybranou pomoc zatím nikoho nemáme. Zkuste zrušit výběr nahoře. Služba je nová a ajťáci přibývají.'));
   if (!all.length) resultsEl.append(emptyStart());
   updateListControls(list.length, visible.length);
+  $('#far').hidden = !isFar(list[0]);
   for (const [id, m] of markers) {
     const shownOnMap = list.some((h) => h.id === id);
     if (shownOnMap && !map.hasLayer(m)) m.addTo(map);
@@ -182,7 +188,7 @@ function popupContent(h) {
     div.append(el('br'));
     const a = el('a', null, formatPhone(h.phone));
     a.href = `tel:${h.phone}`;
-    a.addEventListener('click', () => countCallClick());
+    a.addEventListener('click', () => countContactClick('phone'));
     div.append(a);
   }
   return div;
@@ -271,6 +277,8 @@ btnLessEl.addEventListener('click', () => {
   render();
   $('.list-area').scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
+
+$('#trust-check').addEventListener('click', () => { $('#bezpecne').parentElement.open = true; });
 
 $('#services').addEventListener('change', () => {
   visibleLimit = INITIAL_LIMIT;
