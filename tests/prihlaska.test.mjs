@@ -119,3 +119,12 @@ test('extractHelper rejects edited JSON that breaks the rules', () => {
 test('upsertHelper replaces by id', () => {
   assert.deepEqual(upsertHelper([{ id: 'a', v: 1 }, { id: 'b' }], { id: 'a', v: 2 }), [{ id: 'b' }, { id: 'a', v: 2 }]);
 });
+
+test('built-in object property names are not services', () => {
+  assert.deepEqual(fromForm({ ...form(), services: ['constructor', 'toString', 'pocitac'] }).services, ['pocitac']);
+});
+
+test('web with a user part that imitates another site is rejected', () => {
+  assert.match(validate({ ...valid(), web: 'https://www.csas.cz@evil.example/' }).join(), /Web/);
+  assert.deepEqual(validate({ ...valid(), web: 'https://example.cz/@jan' }), []);
+});

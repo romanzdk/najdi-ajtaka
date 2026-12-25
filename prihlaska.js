@@ -26,7 +26,7 @@ export function fromForm(raw) {
     phone: phone ? normalizePhone(phone) : '',
     email: oneLine(raw.email, 200),
     web: oneLine(raw.web, 200),
-    services: Array.isArray(raw.services) ? raw.services.filter((s) => s in SERVICES) : [],
+    services: Array.isArray(raw.services) ? raw.services.filter((s) => Object.hasOwn(SERVICES, s)) : [],
     visits: raw.visits === true,
     note: String(raw.note ?? '').replace(/[\p{Cf}]/gu, '').replace(/\r\n/g, '\n').trim().slice(0, 300),
     ico: oneLine(raw.ico, 20).replace(/\s/g, ''),
@@ -47,6 +47,8 @@ export function validate(p) {
   if (p.phone && !/^(\+420)?[2-7]\d{8}$/.test(p.phone)) errors.push('Telefon: napište prosím jedno české číslo, např. 777 123 456.');
   if (p.email && !/^[^\s@?&]+@[^\s@?&]+\.[a-z]{2,}$/i.test(p.email)) errors.push('E-mail: napište prosím jen e-mailovou adresu, např. jan@seznam.cz.');
   if (p.web && !/^https?:\/\/[^\s]+\.[^\s]+$/i.test(p.web)) errors.push('Web: napište celou adresu včetně https://');
+  // https://bank.cz@other.cz opens other.cz but reads like the bank.
+  if (p.web && /^https?:\/\/[^/?#\\]*@/i.test(p.web)) errors.push('Web: adresa nesmí mít před názvem webu znak @.');
   if (p.ico && !/^\d{8}$/.test(p.ico)) errors.push('IČO má 8 číslic.');
   if (!p.services.length) errors.push('Vyberte prosím aspoň jednu oblast, se kterou pomáháte.');
   return errors;
