@@ -91,3 +91,19 @@ test('identical application sent again within an hour is not created twice', asy
   await worker.fetch(post({ ...form, note: 'Oprava poznámky' }), env);
   assert.equal(issues.length, 2);
 });
+
+test('JSON that is not an object gets 400 instead of crashing', async () => {
+  for (const body of [null, 1, 'x', []]) {
+    const res = await worker.fetch(post(body), env);
+    assert.equal(res.status, 400);
+  }
+  assert.equal(calls.length, 0);
+});
+
+test('oversized request is refused by its declared length', async () => {
+  const req = post(form);
+  req.headers.set('Content-Length', '5000000');
+  const res = await worker.fetch(req, env);
+  assert.equal(res.status, 413);
+  assert.equal(req.bodyUsed, false);
+});

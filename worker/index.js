@@ -53,14 +53,17 @@ export default {
       return json({ errors: ['Příliš mnoho pokusů. Zkuste to prosím za pár minut.'] }, 429, origin);
     }
 
+    const tooLong = () => json({ errors: ['Přihláška je moc dlouhá.'] }, 413, origin);
+    if (Number(req.headers.get('Content-Length')) > 40000) return tooLong();
     const text = await req.text();
-    if (text.length > 10000) return json({ errors: ['Přihláška je moc dlouhá.'] }, 413, origin);
+    if (text.length > 10000) return tooLong();
     let raw;
     try {
       raw = JSON.parse(text);
     } catch {
       return json({ errors: ['Špatný požadavek.'] }, 400, origin);
     }
+    if (raw === null || typeof raw !== 'object' || Array.isArray(raw)) return json({ errors: ['Špatný požadavek.'] }, 400, origin);
     // Honeypot field is hidden from people; bots fill it. Pretend success so they don't retry.
     if (raw.website) return json({ ok: true }, 200, origin);
     if (!(await turnstileOk(raw.turnstileToken, ip, env.TURNSTILE_SECRET))) {
@@ -86,7 +89,6 @@ export default {
       console.error('GitHub issue create failed', res.status, await res.text());
       return json({ errors: [FAIL] }, 502, origin);
     }
-    const issue = await res.json().catch(() => ({}));
     return json({ ok: true }, 200, origin);
   },
 };
